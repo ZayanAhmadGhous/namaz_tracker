@@ -59,7 +59,7 @@ Access the app directly in your browser and start tracking your prayers.
 
 ```bash id="r82k1p"
 git clone https://github.com/ZayanAhmadGhous/namaz_tracker.git
-cd namaz-tracker
+cd namaz_tracker
 ```
 
 ### Install Dependencies
