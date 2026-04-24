@@ -58,7 +58,7 @@ Access the app directly in your browser and start tracking your prayers.
 ### Clone Repository
 
 ```bash id="r82k1p"
-git clone https://github.com/your-username/namaz-tracker.git
+git clone https://github.com/ZayanAhmadGhous/namaz_tracker.git
 cd namaz-tracker
 ```
 
